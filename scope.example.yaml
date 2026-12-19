@@ -21,7 +21,7 @@ authorizations:
     exclusions:
       - "10.0.10.1"                              # 本番ルータ
       - "https://app.example.com/admin/"         # 管理画面配下は対象外
-    allowed_profiles: [passive, standard]        # active は別承認で検証環境のみ
+    allowed_profiles: [passive, standard]        # active は別承認で、利用の少ない時間帯に
     time_window: "Mon-Fri 22:00-06:00"          # 日付をまたぐ指定も可
     rate_limit: { rps: 10, concurrency: 5 }
     verify_dns: true
